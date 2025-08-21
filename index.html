@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pac-Man MVP</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-image: url('background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        #gameCanvas {
+            border: 2px solid #2121ff;
+            background-color: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(2px);
+        }
+        
+        #gameInfo {
+            color: white;
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        #score, #lives, #level {
+            margin: 10px;
+            font-size: 18px;
+        }
+        
+        .game-over {
+            color: #ff0000;
+            font-size: 24px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    
+    <div id="gameInfo">
+        <div id="score">Skor: 0</div>
+        <div id="lives">Can: 3</div>
+        <div id="level">Seviye: 1</div>
+    </div>
+    
+    <script src="js/model.js"></script>
+    <script src="js/view.js"></script>
+    <script src="js/presenter.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
